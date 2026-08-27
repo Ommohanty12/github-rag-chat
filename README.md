@@ -107,4 +107,4 @@ URL before deploying the frontend, and update the CORS `allow_origins` in
 - Public repos only (no GitHub OAuth for private repos yet).
 - Repos capped at 500 indexable files by default (`MAX_FILES_PER_REPO` in `config.py`) to avoid blowing through free-tier rate limits — raise this later if needed.
 - No caching by commit hash yet — re-indexing the same repo re-embeds everything. Fine for a demo, worth adding before real use.
-- Render's free tier sleeps after 15 minutes idle — first request after inactivity will be slow.
+- Render's free tier sleeps after 15 minutes idle — first request after inactivity will be slow bro.
