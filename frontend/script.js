@@ -1,5 +1,5 @@
 // Change this to your deployed backend URL once you deploy (e.g. Render)
-const API_BASE_URL = "http://localhost:8000";
+const API_BASE_URL = "https://github-rag-chat-1.onrender.com";
 
 const repoUrlInput = document.getElementById("repoUrl");
 const indexBtn = document.getElementById("indexBtn");
