@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RepoMind - Chat With Any GitHub Repo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <span class="eyebrow">AI CODE ASSISTANT</span>
+</div>
+
+<header class="hero">
+  <h1 class="hero-title">
+    CHAT<br>
+    WITH<span class="dot">.</span><br>
+    ANY REPO
+  </h1>
+  <p class="hero-sub">paste a link, get answers straight from the code</p>
+</header>
+
+<main class="container">
+
+  <section class="panel repo-panel">
+    <label class="panel-label">Step 1 &mdash; Index a repository</label>
+    <div class="repo-input-row">
+      <input type="text" id="repoUrl" placeholder="https://github.com/owner/repo" />
+      <button id="indexBtn">Index Repo</button>
+    </div>
+    <p id="indexStatus" class="status"></p>
+  </section>
+
+  <section id="chatSection" class="panel chat-panel hidden">
+    <label class="panel-label">Step 2 &mdash; Ask anything about it</label>
+    <div id="chatWindow" class="chat-window"></div>
+    <div class="chat-input-row">
+      <input type="text" id="questionInput" placeholder="e.g. Explain the main.py file" />
+      <button id="askBtn">Ask</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>built with RAG &bull; retrieval grounded in your repo's real code</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
